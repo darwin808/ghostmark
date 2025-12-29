@@ -1,0 +1,14 @@
+{
+  "name": "ghostmark",
+  "version": "1.0.0",
+  "description": "Highlight names of people and companies who ghosted you across all websites",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "icons": "node scripts/generate-icons.js"
+  },
+  "keywords": ["chrome-extension", "highlighter"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}

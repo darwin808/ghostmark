@@ -1,0 +1,8 @@
+.ghostmark-highlight {
+  background-color: #ff4444 !important;
+  color: #ffffff !important;
+  padding: 0.1em 0.2em !important;
+  border-radius: 2px !important;
+  font-weight: inherit !important;
+  box-shadow: 0 1px 3px rgba(255, 68, 68, 0.3) !important;
+}
