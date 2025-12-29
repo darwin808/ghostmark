@@ -1,10 +1,10 @@
 # GhostMark
 
-A Chrome extension to highlight names of people and companies who ghosted your job applications.
+A Chrome extension that helps you remember important names and keywords by highlighting them across every website you visit.
 
 ## Features
 
-- Add names/keywords to your "ghost list"
+- Add names or keywords to your personal highlight list
 - Automatically highlights matches on any website (red background)
 - Case-insensitive substring matching
 - Works on dynamic content (SPAs, React, Vue, etc.)

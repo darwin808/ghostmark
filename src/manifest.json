@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "GhostMark",
   "version": "1.0.0",
-  "description": "Highlight names of people and companies across all websites",
+  "description": "Highlight important names and keywords across every website you visit",
   "permissions": ["storage"],
   "action": {
     "default_popup": "popup/popup.html",

@@ -1,7 +1,7 @@
 {
   "name": "ghostmark",
   "version": "1.0.0",
-  "description": "Highlight names of people and companies who ghosted you across all websites",
+  "description": "Highlight important names and keywords across every website you visit",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.js",
